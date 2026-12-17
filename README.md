@@ -1,66 +1,39 @@
-Hi there! 👋 I'm Adam Ibrahim Hassan
-🌍 GIS & Remote Sensing Specialist
-🛰️ Geospatial Developer | Earth Observation Analyst
-📍 Based in the Netherlands 🇳🇱
+# Adam Ibrahim Hassan
+### GIS & Remote Sensing Specialist | Geospatial Developer
 
-👨‍💻 About Me
-I'm a GIS & Remote Sensing Specialist with over 9 years of professional experience in geospatial data analysis, spatial database development, Web GIS applications, and Earth Observation.
+📍 Netherlands 🇳🇱
 
-My professional background includes geospatial projects with UNOPS, FAO, government institutions, and academic organizations.
+## About Me
 
-I specialize in developing GIS solutions that support environmental monitoring, climate change adaptation, water resource management, and spatial decision-making.
+Geospatial professional with 9+ years of experience in
+GIS development, remote sensing, spatial databases,
+and Web GIS solutions.
 
-🛠️ Technical Skills
-    GIS & Mapping
-    ArcGIS Pro
-    ArcGIS Enterprise
-    ArcGIS Online
-    QGIS
-    Remote Sensing & Earth Observation
-    Google Earth Engine
-    ENVI
-    ERDAS Imagine
-    Satellite Image Processing
-    Land Use / Land Cover Classification
-    Programming & Automation
-    Python
-    ArcPy
-    GeoPandas
-    SQL
-    JavaScript
-    FME
-    Web GIS & Spatial Databases
-    PostgreSQL / PostGIS
-    GeoServer
-    GeoNode
-    ArcGIS API for JavaScript
-🚀 Featured Geospatial Projects
-🌍 Climate Change Vulnerability Geoportal
-Development of an open-source geospatial platform supporting climate adaptation planning.
+Experienced in delivering geospatial projects for
+UN agencies, government institutions, and academia,
+with a focus on environmental monitoring, climate
+adaptation, and water resource management.
 
-Technologies: GeoNode | PostGIS | Python | QGIS
+## Technical Expertise
 
-💧 Urban Water Infrastructure GIS
-GIS solutions for urban water infrastructure management and spatial data analysis.
+- **GIS:** ArcGIS Pro, ArcGIS Enterprise, QGIS
+- **Remote Sensing:** Google Earth Engine, ENVI, ERDAS
+- **Programming:** Python, ArcPy, GeoPandas, SQL, JavaScript
+- **Spatial Databases:** PostgreSQL/PostGIS, SQL Server
+- **Web GIS:** GeoNode, GeoServer, ArcGIS API for JavaScript
+- **Data Processing:** FME, Power BI
 
-Technologies: ArcGIS | FME | Power BI
+## Selected Projects
 
-🛰️ National Land Cover Mapping
-Satellite image classification for national land use and land cover datasets.
+- **Climate Vulnerability Geoportal:** GeoNode & PostGIS
+- **Urban Water Infrastructure GIS:** ArcGIS Pro & FME
+- **National LULC Mapping:** Google Earth Engine
 
-Technologies: Google Earth Engine | Remote Sensing
+## Education
 
-🎓 Education
-    MSc in Geoinformatics
-    BSc in Geoinformatics
-    Intermediate Diploma in GIS & Remote Sensing
-🌱 Areas of Interest
-    Earth Observation
-    Climate Change Monitoring
-    Water Resources Management
-    Environmental GIS
-    Spatial Data Infrastructure
-    Open Source Geospatial Technologies
-📫 Connect With Me
-    LinkedIn
+**MSc in Geoinformatics** | Future University
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/adam-ibrahim-hassan)
 
